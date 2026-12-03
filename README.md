@@ -5,9 +5,7 @@
   </picture>
 </a>
 
-hello, i'm alfred.
-
-i study economics, with an interest in machine learning, trading and computing.
+hi there<.
 
 `~/alfred $` <img src="assets/cursor.svg" width="9" height="18" alt="">
 
