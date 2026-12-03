@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-hi there<.
+hi there!
 
 `~/alfred $` <img src="assets/cursor.svg" width="9" height="18" alt="">
 
